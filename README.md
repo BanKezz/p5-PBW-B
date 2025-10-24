@@ -61,14 +61,17 @@ Model dapat menyimpan unicode characters
 ✅ Serialization
 
 # Preview Aplikasi SMP Ceria
-- Saat Halaman Utama
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c0efedd4-975c-43da-9584-83459c40d029" />
+- Halaman Utama
+![WhatsApp Image 2025-10-24 at 23 59 50_7887979e](https://github.com/user-attachments/assets/5026dff1-930a-472f-90c6-88ac8036da24)
 
-- Saat Belum ada inputan
-<img width="1919" height="756" alt="image" src="https://github.com/user-attachments/assets/04a53866-e514-47de-bf28-4d4d05dc76e7" />
 
-- Setelah di input data
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/062830db-7f3e-433e-b53f-805c53fe5e52" />
+- Contoh Inputan
+![WhatsApp Image 2025-10-24 at 23 59 50_022ec782](https://github.com/user-attachments/assets/d825c533-6d10-4e25-b855-ade798a020a9)
+
+
+- Setelah menginput
+![WhatsApp Image 2025-10-24 at 23 59 50_5a06cf5f](https://github.com/user-attachments/assets/a0f5ddcc-971e-4a14-9424-3cc289fadf7e)
+
 
 
 Model dapat mengkonversi ke array
